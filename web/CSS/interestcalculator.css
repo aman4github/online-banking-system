@@ -1,0 +1,115 @@
+/* ===== Google Font Import - Poppins ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: 'Poppins', sans-serif; */
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(to right, #ecd3ef, rgb(166, 29, 235), #d70b0b);
+}
+
+.calculator {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #ffffff;
+    position: absolute;
+    transform: translate(-15%, -40%);
+    /* align-items: center; */
+    top: 50%;
+    left: 35%;
+    width: 40vw;
+    height: 70%;
+    max-width: 600px;
+    min-width: 350px;
+    padding: 60px 30px;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+label {
+    display: block;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+input {
+    margin-bottom: 20px;
+    border: none;
+    font-size: 20px;
+    border-bottom: 2px solid #585858;
+    color: #585858;
+    padding: 2px 15px;
+}
+
+input:focus {
+    outline: none;
+    border-bottom: 2.4px solid #f1070a;
+}
+
+.input-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.input-wrapper input {
+    width: 100%;
+}
+
+.time-wrapper input {
+    width: 60%;
+}
+
+select {
+    width: 35%;
+    border: 1px solid #585858;
+    font-size: 20px;
+    margin-left: 3%;
+    padding: 8px 0;
+    border-radius: 5px;
+}
+
+button {
+    display: block;
+    background-color: rgb(174, 105, 209);
+    border: none;
+    color: #ffffff;
+    margin: 20px auto 0 auto !important;
+
+    padding: 15px 40px;
+    font-size: 20px;
+    border-radius: 10px !important;
+    justify-content: center;
+    width: 150px;
+}
+
+button:hover {
+    background-color: rgb(166, 29, 235);
+}
+
+#result {
+    background-color: #FFF3DA;
+    margin-top: 15px;
+    color: #585858;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#result div {
+    margin-bottom: 10px;
+}
+
+#result span {
+    color: #000000;
+    font-weight: 500;
+}

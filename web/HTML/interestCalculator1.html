@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savings Account Interest Calculator</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet" />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../CSS/interestcalculator.css" />
+    <!----======== CSS ======== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="shortcut icon" href="../img/Logo/icon-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../CSS/navbar.css">
+    <!----===== Iconscout CSS ===== -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <style>
+        body {
+            top: 0;
+            background: linear-gradient(to right, #D2E0FB, #F875AA, #00A9FF);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar starts here -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary nav-color bg-secondary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="../img/Logo/main_logo.png" alt="" height="0" width="120" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse pre-nav" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" aria-current="page" href="#">Savings Account Interest Calculator</a>
+                    </li>
+<!--                    <li class="nav-item">
+                        <a class="nav-link" href="#">Business</a>
+                    </li>-->
+<!--                    <li class="nav-item">
+                        <a class="nav-link" href="#calculatorPart">Calculator</a>
+                    </li>-->
+                </ul>
+
+<!--                <a href="#helpdiv">
+                    <button type="button" class="btn btn-help">Help</button>
+                </a>-->
+
+<!--                <div class="dropdown dropdown1">
+                    <button class="btn btn-clr dropdown-toggle drop" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        About Us
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><button class="dropdown-item" type="button">Contact</button></li>
+                        <li><button class="dropdown-item" type="button">MD & CEO</button></li>
+                        <li><button class="dropdown-item" type="button">Board of Directors</button></li>
+                        <li><button class="dropdown-item" type="button">Awards & Accolades</button></li>
+                    </ul>
+                </div>-->
+
+<!--                <div class="dropdown dropdown2">
+                    <button class="btn btn-clr dropdown-toggle drop" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Investors
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><button class="dropdown-item" type="button">Contact</button></li>
+                        <li><button class="dropdown-item" type="button">MD & CEO</button></li>
+                        <li><button class="dropdown-item" type="button">Board of Directors</button></li>
+                        <li><button class="dropdown-item" type="button">Awards & Accolades</button></li>
+                    </ul>
+                </div>-->
+
+                <!-- Modal starts here  -->
+                <!-- Button trigger modal -->
+<!--                <button type="button" class="btn btn-primary modal-login" data-bs-toggle="modal"
+                    data-bs-target="#staticBackdrop">
+                    LOGIN
+                </button>-->
+
+                <!-- Modal -->
+<!--                <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+                    tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <img src="../img/Modal/question-mark.png" class="modal-img img-fluid" alt="">
+                            </div>
+                            <div class="modal-body">
+                                <a href="adminLogin.html">
+                                    <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">LOGIN FOR
+                                        ADMIN</button>
+                                </a>
+                                <a href="loginCustomer.html" target="_blank">
+                                    <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">LOGIN FOR
+                                        CUSTOMER</button>
+                                </a>
+                            </div>
+                            <div class="modal-footer">
+                                <P>Don't have an Account ?
+                                    <a href="savings_Account_form.html" target="_blank">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">APPLY
+                                            NOW</button>
+                                    </a>
+                                </P>
+                            </div>
+                            <div class="modal-close">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>-->
+                <!-- Modal ends here  -->
+
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar ends here -->
+
+    <div class="calculator">
+        <div class="input-wrapper">
+            <div class="wrapper">
+                <label for="principal">Principal(Rs):</label>
+                <input type="text" id="principal" value="1000" />
+            </div>
+            <div class="wrapper">
+                <label for="rate">Rate(%):</label>
+                <input type="text" id="rate" value="5" />
+            </div>
+        </div>
+        <label for="time">Time:</label>
+        <div class="time-wrapper">
+            <input type="text" id="time" value="1" />
+            <select name="duration" id="duration">
+                <option value="year">Year</option>
+                <option value="month">Month</option>
+            </select>
+        </div>
+        <button id="calculate-btn">Calculate</button>
+        <div id="result"></div>
+    </div>
+    <!-- Script -->
+    <script src="../JAVASCRIPT/interestcalculator.js"></script>
+</body>
+
+</html>

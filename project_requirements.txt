@@ -1,0 +1,3 @@
+JDK - JAVA 1.8
+DATABASE - ORACLE 10G
+IDE - NETBEANS 8.2 (Glassfish Server 4.1.1 included)

@@ -1,0 +1,22 @@
+# Compiled output
+/build/
+
+# NetBeans private files
+/nbproject/private/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
+*.class
+*~
+.LCK*
